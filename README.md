@@ -1,3 +1,6 @@
+<!-- umbrella-banner -->
+<p align="center"><img src=".github/banner.png" alt="Stirling Half-Plane: verify track" width="100%"></p>
+
 # Deb-Sokal half-plane conjectures for n up to 120
 
 Exact integer verification of Conjectures 7.5 and 7.7 for 2 <= n <= 120. Both remain open in general. Not formalized in Lean.
