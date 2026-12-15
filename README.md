@@ -7,7 +7,7 @@
 Exact integer verification of Conjectures 7.5 and 7.7 for 2 <= n <= 120. Both remain open in general. Not formalized in Lean.
 
 - Paper: [paper.pdf](paper.pdf)
-- Verify: `python verify_hurwitz.py 120`
+- Verify: `python verify_hurwitz.py 120` (Python 3.8+, standard library only)
 - Collection: [leanconjectures](https://github.com/josephreggy23-coder/leanconjectures)
 
 Not peer reviewed. Priority is not asserted; corrections are welcome through issues.
