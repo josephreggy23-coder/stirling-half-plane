@@ -8,6 +8,6 @@ Exact integer verification of Conjectures 7.5 and 7.7 for 2 <= n <= 120. Both re
 
 - Paper: [paper.pdf](paper.pdf)
 - Verify: `python verify_hurwitz.py 120` (Python 3.8+, standard library only); prints `7.5 and 7.7 hold exactly for 2 <= n <= 120` on success
-- Collection: [leanconjectures](https://github.com/josephreggy23-coder/leanconjectures)
+- Collection: [lean-conjecture-notes](https://github.com/josephreggy23-coder/lean-conjecture-notes)
 
 Not peer reviewed. Priority is not asserted; corrections are welcome through issues.
