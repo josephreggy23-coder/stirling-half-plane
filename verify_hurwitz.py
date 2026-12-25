@@ -1,4 +1,4 @@
-"""Exact integer Routh-Hurwitz check of Deb-Sokal Conjectures 7.5 and 7.7. usage: python verify_hurwitz.py [N]. Standard library only."""
+"""Exact integer Routh-Hurwitz check of Deb-Sokal Conjectures 7.5 and 7.7. usage: python verify_hurwitz.py [N] (default 120). Standard library only."""
 import sys
 from math import gcd, comb
 def polys(r,N,cyc):
