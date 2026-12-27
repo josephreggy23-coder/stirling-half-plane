@@ -13,6 +13,7 @@ def polys(r,N,cyc):
             T[m+1][k]=v
     return lambda n:[T[n+(r-1)*k][k] if n+(r-1)*k<=M else 0 for k in range(n+1)]
 def hurwitz(c):
+    # c: integer coefficients, lowest degree first. Strips the zero roots, then runs the Routh array, dividing each row by its positive gcd (signs are unchanged)
     c=c[next(i for i,a in enumerate(c) if a):][::-1]; a,b=c[0::2],c[1::2]
     if not all(t>0 for t in c): return False
     while b:
